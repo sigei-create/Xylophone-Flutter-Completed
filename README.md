@@ -1,29 +1,30 @@
-![App Brewery Banner](https://github.com/londonappbrewery/Images/blob/master/AppBreweryBanner.png)
+# 🎶 Xylophone Flutter App
 
+This is a colorful sound-playing app I built while learning Flutter. It helped me understand how to work with audio, build reusable widgets, and structure cross-platform apps. I’ve customized it to support Android, iOS, Web, and Windows — and added my own polish to make it client-ready.
 
-# Xylophone 🎹
+## 🚀 What I Learned
 
-## Our Goal
+- How to integrate open-source Flutter packages
+- Playing audio on multiple platforms (Android, iOS, Web)
+- Building reusable UI components with Dart
+- Writing functions with input/output in Dart
+- Understanding `var`, `const`, and `final`
+- Using Dart lists and looping through them
+- Structuring a multi-platform Flutter project
 
-In this tutorial we will be diving into more Dart programming concepts such as lists, loops, functions and much much more. By the end of this modules, you should be conformable using Flutter packages and building repeated widgets.
+## 🖼️ Screenshots
 
+| Home Screen | Playing Notes |
+|-------------|---------------|
+| ![Home](screenshots/home.png) | ![Playing](screenshots/playing.png) |
 
-## What you will create
+> Want to see it in action? Clone the repo and run it locally.
 
-We’re going to make a music app that plays Xylophone sounds. For every Beethoven out there, this will let you unleash your musical talent where ever you are. 
+## 💻 Getting Started
 
-![Finished App](https://github.com/londonappbrewery/Images/blob/master/xylophone-flutter.png)
+```bash
+git clone https://github.com/sigei-create/xylophone-flutter-wesley.git
+cd xylophone-flutter-wesley
+flutter pub get
+flutter run
 
-## What you will learn
-
-- How to incorporate open source libraries of code into your project using Flutter Packages.
-- How to play sound on both iOS and Android.
-- How to generate repeated user interface Widgets.
-- How to use Dart functions that can take input arguments as well as return an output.
-- What is the difference between var, const and final in Dart.
-- How to use Dart lists.
-- How to loop through code using a Dart for loop.
-
->This is a companion project to The App Brewery's Complete Flutter Development Bootcamp, check out the full course at [www.appbrewery.co](https://www.appbrewery.co/)
-
-![End Banner](https://github.com/londonappbrewery/Images/blob/master/readme-end-banner.png)
