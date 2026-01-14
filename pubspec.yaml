@@ -1,26 +1,37 @@
 name: xylophone
-description: A new Flutter application.
+description: A simple Flutter xylophone app with sound playback.
 
+# App version
 version: 1.0.0+1
 
+# Dart SDK constraints (null safety requires >=2.12.0)
 environment:
-  sdk: ">=2.0.0-dev.68.0 <3.0.0"
+  sdk: ">=2.17.0 <4.0.0"   # bump minimum to 2.17 for Flutter 3+ stability
 
 dependencies:
   flutter:
     sdk: flutter
 
-  cupertino_icons: ^0.1.2
-  audioplayers: ^0.17.4
+  # UI icons
+  cupertino_icons: ^1.0.8
+
+  # Latest audioplayers package (null safety + web support)
+  audioplayers: ^6.5.1
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  flutter_lints: ^3.0.1   # add linting for modern best practices
 
 flutter:
-
   uses-material-design: true
 
+  # Asset folder for sound files
   assets:
-    - assets/
-
+    - assets/note1.wav
+    - assets/note2.wav
+    - assets/note3.wav
+    - assets/note4.wav
+    - assets/note5.wav
+    - assets/note6.wav
+    - assets/note7.wav
